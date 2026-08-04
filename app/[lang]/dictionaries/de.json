@@ -1,0 +1,1303 @@
+{
+  "auth": {
+    "login": {
+      "title": "Anmelden",
+      "description": "Willkommen zurück! Greifen Sie sicher auf Ihr Konto zu.",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "forgot_password": "Passwort vergessen?",
+      "login": "Anmelden",
+      "no_account": "Noch kein Konto?",
+      "register": "Registrieren"
+    },
+    "register": {
+      "title": "Konto erstellen",
+      "description": "Erstellen Sie ein Konto für sichere und reibungslose Nutzung",
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "terms": "Ich stimme den Nutzungsbedingungen und der Datenschutzrichtlinie von Tech Takes zu.",
+      "register": "Registrieren",
+      "already_account": "Bereits ein Konto?",
+      "login": "Anmelden",
+      "agree_terms": "Ich stimme Tech Takes zu",
+      "and": "und",
+      "terms_of_service": "Nutzungsbedingungen",
+      "privacy_policy": "Datenschutzrichtlinie"
+    },
+    "forgot": {
+      "title": "Passwort zurücksetzen",
+      "description": "Bitte geben Sie die E-Mail-Adresse ein, die mit Ihrem Konto verknüpft ist, und wir senden Ihnen einen Link zum Zurücksetzen Ihres Passworts.",
+      "email": "E-Mail",
+      "reset_password": "Passwort zurücksetzen",
+      "back": "Zurück"
+    },
+    "verify": {
+      "back": "Zurück",
+      "title": "Bitte überprüfen Sie Ihre E-Mails!",
+      "description": "Wir haben einen 6-stelligen Bestätigungscode an",
+      "description_end": "gesendet. Bitte geben Sie den Code unten ein, um Ihre E-Mail-Adresse zu bestätigen.",
+      "otp_label": "Bestätigungscode eingeben",
+      "verify": "Bestätigen",
+      "not_received": "Code nicht erhalten?",
+      "resend": "Code erneut senden"
+    },
+    "reset": {
+      "back": "Zurück",
+      "title": "Geben Sie Ihr neues Passwort ein.",
+      "description": "Schützen Sie Ihr Konto mit einem neuen Passwort.",
+      "password": "Passwort",
+      "confirm_password": "Passwort bestätigen",
+      "enter_password": "Passwort eingeben",
+      "enter_confirm_password": "Passwort bestätigen",
+      "update": "Passwort aktualisieren"
+    },
+    "business_profile_setup": {
+      "title": "Unternehmenseinrichtung",
+      "subtitle": "Bitte richten Sie Ihre Unternehmensinformationen ein",
+      "upload_logo": "Logo hochladen",
+      "upload_cover": "Titelbild hochladen",
+      "working_days_hours": "Arbeitstage & Öffnungszeiten",
+      "days": {
+        "Sunday": "Sonntag",
+        "Monday": "Montag",
+        "Tuesday": "Dienstag",
+        "Wednesday": "Mittwoch",
+        "Thursday": "Donnerstag",
+        "Friday": "Freitag",
+        "Saturday": "Samstag"
+      },
+      "no_days_selected": "Wählen Sie oben Arbeitstage aus, um die täglichen Schichten zu konfigurieren.",
+      "open": "Öffnet",
+      "close": "Schließt",
+      "save_continue": "Speichern & Fortfahren"
+    },
+    "business_info_form": {
+      "title": "Unternehmenseinstellungen",
+      "subtitle": "Bitte richten Sie Ihre Unternehmensinformationen ein",
+      "business_name_label": "Unternehmensname",
+      "business_name_placeholder": "Geben Sie Ihren Unternehmensnamen ein",
+      "business_category_label": "Unternehmenskategorie",
+      "phone_number_label": "Telefonnummer",
+      "phone_number_placeholder": "XXXXXXXXXX",
+      "email_address_label": "E-Mail-Adresse",
+      "email_address_placeholder": "Geben Sie Ihre E-Mail-Adresse ein",
+      "address_placeholder": "Vollständige Adresse eingeben",
+      "address_required": "Adresse ist erforderlich",
+      "submit_button": "Jetzt kostenlos registrieren",
+      "already_have_account": "Haben Sie bereits ein Konto?",
+      "login_link": "Anmelden",
+      "toast_success": "Weiter zum nächsten Schritt der Profil-Einrichtung"
+    },
+    "verification_success": {
+      "title": "E-Mail-Bestätigung erfolgreich",
+      "login_button": "Anmelden",
+      "image_alt": "E-Mail-Bestätigung erfolgreich"
+    }
+  },
+  "layout": {
+    "top": {
+      "desktop": "🔥 Genieße bis zu 70 % Rabatt auf erstklassige Wellness-Erlebnisse. Buche deinen nächsten Self-Care-Moment noch heute.",
+      "mobile": "🔥 Bis zu 70 % Rabatt – nicht verpassen!"
+    },
+    "nav": {
+      "home": "Startseite",
+      "deals": "Deals",
+      "nearby": "Deals In der Nähe",
+      "how_it_works": "So funktioniert's",
+      "for_business": "Für Unternehmen",
+      "contact_us": "Kontakt",
+      "category": "Kategorien",
+      "mobile_menu": "Menü"
+    },
+    "footer": {
+      "shopping": "Einkaufen",
+      "customer_services": "Kundenservice",
+      "newsletter_desc": "Abonnieren Sie unseren Newsletter & erhalten Sie exklusiv 10% Rabatt auf Ihre erste Bestellung.",
+      "email_placeholder": "E-Mail-Adresse eingeben",
+      "subscribe": "ABONNIEREN",
+      "follow_us": "Folgen Sie uns",
+      "links": {
+        "wishlist": "Wishlist",
+        "category": "Kategorie",
+        "deals": "Deals",
+        "faq": "FAQ",
+        "contact_us": "Kontakt",
+        "privacy_policy": "Datenschutzrichtlinie",
+        "terms_condition": "Allgemeine Geschäftsbedingungen"
+      },
+      "features": {
+        "discover": {
+          "title": "Lokale Deals entdecken",
+          "desc": "Finde die besten Angebote in deiner Nähe in Echtzeit."
+        },
+        "save": {
+          "title": "Jedes Mal mehr sparen",
+          "desc": "Exklusive Rabatte bei jedem Einkauf."
+        },
+        "payment": {
+          "title": "Flexible Zahlung",
+          "desc": "Wähle deine bevorzugte Option."
+        },
+        "support": {
+          "title": "Online-Support",
+          "desc": "24 Stunden am Tag, 7 Tage die Woche."
+        }
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "badge": "DEINE STADT. DEINE DEALS.",
+      "title": {
+        "first": "Entdecke tolle",
+        "second": "lokale",
+        "third": "Angebote"
+      },
+
+      "offer_badge": {
+        "location_badge": "Sparen heute bis zu",
+        "discount": "70%",
+        "daily_deals": "Heute"
+      },
+
+      "sub_title_1": "Spare ",
+      "sub_title_2": "bis zu 70 %",
+      "sub_title_3": "auf Erlebnisse, die du liebst.",
+      "desc_1": "Finde exklusive Rabatte auf Restaurants, Spas, Abenteuer, Beauty-Behandlungen und lokale Aktivitäten.",
+      "desc_2": "Jeden Tag neue Deals!",
+
+      "features": {
+        "verified_deals": "Geprüfte Angebote",
+        "secure_checkout": "Sicherer Bezahlvorgang",
+        "support": "24/7 Support"
+      }
+    },
+    "stats": {
+      "happy_customers": {
+        "value": "2,500+",
+        "label": "Zufriedene Kunden"
+      },
+      "deals_sold": {
+        "value": "50,000+",
+        "label": "Verkaufte Angebote"
+      },
+      "local_partners": {
+        "value": "300+",
+        "label": "Lokale Partner"
+      },
+      "based_on_reviews": {
+        "value": "4,8 Sterne",
+        "label": "Basierend auf 12.500+ Bewertungen"
+      }
+    },
+    "trusted": {
+      "title": "Von den Besten geschätzt und von allen geliebt",
+      "reviews": {
+        "title": "4,8/5 Bewertung",
+        "subtitle": "Basierend auf 12.500+ Bewertungen"
+      },
+      "payments": {
+        "title": "Sichere Zahlungen",
+        "subtitle": "100% geschützte Transaktionen"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "subtitle": "Wir sind immer für Sie da"
+      }
+    },
+    "steps": {
+      "step1": {
+        "title": "1. Entdecken",
+        "description": "Finde die besten lokalen Angebote in deiner Nähe."
+      },
+      "step2": {
+        "title": "2. Kaufen",
+        "description": "Sicher und sofort online kaufen."
+      },
+      "step3": {
+        "title": "3. Einlösen",
+        "description": "Löse deinen Deal ein und genieße fantastische Erlebnisse."
+      }
+    },
+    "sections": {
+      "explore_categories": "Kategorien erkunden",
+      "deals_near_you": "Angebote in deiner Nähe",
+      "trending_now": "Angesagt",
+      "no_categories": "Keine Kategorien gefunden",
+      "no_deals_near": "Keine Angebote in deiner Nähe",
+      "no_trending_deals": "Keine angesagten Angebote"
+    },
+    "promo": {
+      "title_first": "Lass dein Unternehmen wachsen",
+      "title_second": "Mit VOUCHADO",
+      "subtitle_first": "Schließe dich 300+ lokalen Unternehmen an und erreiche",
+      "subtitle_second": "Tausende neue Kunden",
+      "cta": "Werde unser Partner",
+      "stats": {
+        "businesses": "Partnerunternehmen",
+        "customers": "Aktive Kunden",
+        "redeemed": "Eingelöste Angebote"
+      }
+    }
+  },
+  "deals": {
+    "title": "Angebote entdecken und mehr sparen",
+    "description": "Durchstöbern Sie ausgewählte Angebote für jeden Trend, Anlass und Lebensstil.",
+    "category": "ALLE"
+  },
+  "nearby": {
+    "deals_available": "Verfügbare Angebote"
+  },
+  "deal_details": {
+    "promos": {
+      "vouchado_guarantee_title": "Vouchado-Garantie",
+      "vouchado_guarantee_desc": "Sparen Sie immer 20 % und MEHR!",
+      "instant_confirmation_title": "Sofortige Bestätigung",
+      "instant_confirmation_desc": "Buchen & sofort bestätigt werden.",
+      "secure_payments_title": "Sichere Zahlungen",
+      "secure_payments_desc": "100 % sicher und geschützt.",
+      "support_title": "24/7 Support",
+      "support_desc": "Persönlicher Support – kein Chatbot"
+    },
+    "tabs": {
+      "overview": "Übersicht",
+      "whats_included": "Was enthalten ist",
+      "reviews": "Bewertungen"
+    },
+    "guarantees": {
+      "instant_confirmation": "Sofortige Bestätigung",
+      "mobile_ticket": "Mobiles Ticket",
+      "vouchado_guarantee": "Vouchado-Garantie: immer mindestens 20 % sparen"
+    },
+    "booking": {
+      "best_price_guarantee": "Bestpreisgarantie",
+      "reviews_count": "Bewertungen",
+      "save": "Sparen Sie",
+      "instant_confirmation_title": "Sofortige Bestätigung",
+      "instant_confirmation_desc": "Erhalten Sie Ihre Tickets sofort",
+      "mobile_ticket_title": "Mobiles Ticket",
+      "mobile_ticket_desc": "Zeigen Sie Ihr Ticket auf Ihrem Smartphone",
+      "view_cart": "Warenkorb anzeigen",
+      "add_to_cart": "In den Warenkorb",
+      "add_to_wishlist": "Zur Wunschliste hinzufügen",
+      "chat_with_support": "Mit dem Support chatten",
+      "secure_checkout": "Sicherer Checkout",
+      "need_help_title": "Brauchen Sie Hilfe?",
+      "need_help_desc": "Unser Team ist für Sie da."
+    },
+    "messages": {
+      "product_added": "Produkt zum Warenkorb hinzugefügt",
+      "product_removed": "Produkt aus dem Warenkorb entfernt",
+      "login_for_cart": "Bitte melden Sie sich an, um dieses Produkt zum Warenkorb hinzuzufügen",
+      "login_for_wishlist": "Bitte melden Sie sich an, um dieses Produkt zur Wunschliste hinzuzufügen",
+      "login_for_chat": "Bitte melden Sie sich an, um einen Chat zu starten"
+    },
+    "gift_voucher_cart": {
+      "title_line1": "Geschenk",
+      "title_line2": "Gutschein",
+      "subtitle": "Freude, die immer passt.",
+      "desc_prefix": "Überraschen Sie Ihre Liebsten mit einem Geschenkgutschein über",
+      "desc_highlight": "jeden beliebigen Betrag.",
+      "buy_button": "Geschenkgutschein kaufen"
+    },
+    "similar_item": {
+      "title": "Ähnliche Erlebnisse"
+    },
+    "product_location": {
+      "title": "Lokale Informationen",
+      "location_label": "Standort",
+      "opening_hours_label": "Öffnungszeiten",
+      "accessibility_label": "Barrierefreiheit",
+      "not_available": "Nicht verfügbar",
+      "get_direction": "Wegbeschreibung erhalten"
+    },
+    "vouchado_count": {
+      "title": "Vouchado Countdown",
+      "days_suffix": "T",
+      "hours_suffix": "St",
+      "hours_left": "St std verbleibend",
+      "left": "verbleibend",
+      "subtitle": "Nicht verpassen! Dieses Angebot läuft bald ab.",
+      "days": "Tage",
+      "hrs": "Std",
+      "mins": "Min",
+      "secs": "Sek",
+      "deal_ends": "Angebot endet",
+      "loading": "Laden...",
+      "act_now": "Jetzt zugreifen, bevor es vorbei ist!"
+    },
+    "gift_vouchers_success": {
+      "title": "Geschenkgutscheinkauf erfolgreich",
+      "button_continue_shopping": "Weiter einkaufen",
+      "image_alt": "Geschenkgutscheinkauf erfolgreich"
+    }
+  },
+  "how_it_work": {
+    "how_it_work": {
+      "title": "So funktioniert's",
+      "how_it_work": "Vouchado –",
+      "vouchado": "so funktioniert’s",
+      "desc": {
+        "desc_1": "Vouchado macht das Entdecken lokaler Angebote so einfach wie nie zuvor.",
+        "desc_2": "Finde die besten Deals deiner Stadt, kaufe deinen Gutschein in wenigen Sekunden",
+        "desc_3": "und löse ihn ganz bequem per QR-Code direkt vor Ort ein.",
+        "desc_4": "Entdecken",
+        "desc_5": "Kaufen",
+        "desc_6": "Einlösen",
+        "desc_7": "Kein Ausdrucken, keine komplizierten Abläufe –",
+        "desc_8": "einfach sparen und lokale Unternehmen entdecken."
+      }
+    },
+    "steps": {
+      "step_1": {
+        "title": "Angebote entdecken",
+        "subtitle": "Dein perfekter Deal wartet auf dich!",
+        "desc": "Entdecke die besten lokalen Angebote in deiner Nähe – ob Wellness, Restaurants, Freizeit oder besondere Erlebnisse. Mit wenigen Klicks findest du genau die Deals, die zu dir passen.",
+        "features": {
+          "curated": "Handverlesene Deals",
+          "nearby": "In deiner Nähe",
+          "search": "Schnell & einfach gefunden"
+        }
+      },
+      "step_2": {
+        "title": "Gutschein kaufen",
+        "subtitle": "Sicher, schnell & unkompliziert!",
+        "desc": "Hast du dein Lieblingsangebot gefunden? Kaufe deinen Gutschein in wenigen Sekunden und sichere dir deinen Deal. Dein Gutschein ist sofort verfügbar und direkt einsatzbereit.",
+        "features": {
+          "secure": "Sichere Zahlung",
+          "instant": "Sofort verfügbar",
+          "best": "Beste Preise garantiert"
+        }
+      },
+      "step_3": {
+        "title": "Gutschein erhalten",
+        "subtitle": "Dein Gutschein – immer griffbereit!",
+        "desc": "Nach dem Kauf wird dein Gutschein sicher in deinem Konto gespeichert. Du kannst ihn jederzeit einsehen und sofort nutzen.",
+        "features": {
+          "instant": "Sofortiger Gutschein",
+          "stored": "Im Konto gespeichert",
+          "accessible": "Jederzeit abrufbar"
+        }
+      },
+      "step_4": {
+        "title": "Einlösen & genießen",
+        "subtitle": "Zeig deinen Gutschein und genieße!",
+        "desc": "Besuche den Partnerbetrieb, zeige deinen QR-Code vor und erlebe dein Angebot. Einlösen geht schnell, einfach und komplett kontaktlos.",
+        "features": {
+          "quick": "Einfach per QR-Code einlösen",
+          "enjoy": "Exklusive Erlebnisse genießen",
+          "save": "Mehr erleben. Weniger bezahlen."
+        }
+      },
+      "step_5": {
+        "title": "Treuepunkte sammeln",
+        "subtitle": "Punkte sammeln. Vorteile sichern.",
+        "desc": "Sammle bei jedem Einkauf wertvolle Treuepunkte und tausche sie gegen attraktive Vouchado-Gutscheine und exklusive Vorteile ein.",
+        "features": {
+          "collect": "Treuepunkte sammeln",
+          "unlock": "Prämien freischalten",
+          "benefits": "Exklusive Vorteile"
+        }
+      }
+    },
+
+    "for_customer": {
+      "badge_start": "JETZT STARTEN",
+      "sec_1": "Die besten Angebote bleiben nicht ewig.",
+      "sec_2": "Sei einer der Ersten, der sich die heißesten Deals in Deiner Stadt sichert.",
+      "sec_3": "Entdecke neue Orte, spare Geld und genieße exklusive Angebote.",
+      "sec_4": "Und hab vor allem SPASS!"
+    },
+    "for_customer_left_section": {
+      "sec_1": "Melde Dich jetzt an und entdecke",
+      "sec_2": "die besten Angebote",
+      "sec_3": "in Deiner Stadt."
+    },
+    "for_customer_right_section": {
+      "title": "Deine Informationen",
+      "description": "Erzähle uns ein bisschen über Dich, um loszulegen.",
+      "full_name": "Vor- und Nachname",
+      "full_name_placeholder": "Gib hier Deinen Namen ein",
+      "phone_number": "Telefonnummer",
+      "phone_number_placeholder": "Gib hier Deine Telefonnummer ein",
+      "email": "E-Mail",
+      "email_placeholder": "Gib hier Deine E-Mail ein",
+      "your_address": "Deine Adresse",
+      "your_address_placeholder": "Gib hier Deine Adresse ein",
+      "city": "Stadt",
+      "city_placeholder": "Gib hier Deine Stadt ein",
+      "agree_prefix": "Ich stimme den",
+      "terms_and_conditions": "Nutzungsbedingungen",
+      "and": "und",
+      "privacy_policy": "Datenschutzrichtlinien zu.",
+      "submit": "Registrieren — Kostenlos",
+      "already_account": "Bereits ein Konto?",
+      "login_link": "Anmelden"
+    }
+  },
+  "for_business": {
+    "launch_offer": {
+      "title_1": "Launche dein Angebot in wenigen Minuten",
+      "title_2": "und steigere deinen Umsatz.",
+      "desc": "Ganz nach deinen Bedürfnissen und um die Kapazitäten deines Unternehmens optimal auszulasten."
+    },
+    "steps": {
+      "step_1": {
+        "title": "Erstelle dein Angebot",
+        "desc_1": "Lege Rabatt, Verfügbarkeit und Laufzeit fest –",
+        "desc_highlight": "in nur wenigen Minuten."
+      },
+      "step_2": {
+        "title": "Kunden kaufen",
+        "desc_1": "Nutzer entdecken dein Angebot und kaufen Gutscheine",
+        "desc_highlight": "einfach und sicher",
+        "desc_2": "auf dem Marktplatz."
+      },
+      "step_3": {
+        "title": "Kunden lösen ein",
+        "desc_1": "Deine Kunden kommen vorbei und lösen ihren Gutschein ganz unkompliziert per",
+        "desc_highlight": "QR-Code",
+        "desc_2": "ein."
+      }
+    },
+
+    "for_business": {
+      "badge": "FIRST MOVER",
+      "title_1": "In 2 Minuten als ",
+      "title_2": "First Mover ",
+      "title_3": "registrieren"
+    },
+    "for_business_section_left": {
+      "sec_1": "6 Monate provisionsfrei (keine Gebühren)",
+      "sec_2": "Deals erstellen, die zu deinem Business passen",
+      "sec_3": "Im Newsletter gefeatured werden",
+      "sec_4": "Kein Risiko – nur Vorteile"
+    },
+    "for_business_section_right": {
+      "title": "Unternehmensinformationen",
+      "description": "Bitte hinterlege die Informationen zu deinem Unternehmen",
+      "business_name": "Unternehmensname",
+      "business_name_placeholder": "Gib deinen Unternehmensnamen ein",
+      "contact_person": "Ansprechperson",
+      "contact_person_placeholder": "Gib deinen Namen ein",
+      "email": "E-Mail-Adresse",
+      "email_placeholder": "Gib deine E-Mail-Adresse ein",
+      "phone_number": "Telefonnummer",
+      "phone_number_placeholder": "Gib deine Telefonnummer ein",
+      "business_category": "Kategorie",
+      "business_category_placeholder": "Kategorie auswählen",
+      "city": "Stadt",
+      "city_placeholder": "Gib deine Stadt ein",
+      "submit_button": "Jetzt kostenlos registrieren",
+      "login_prompt": "Du hast bereits ein Konto?",
+      "login_link": "Jetzt anmelden"
+    },
+
+    "why_business_with_us": {
+      "title": "Warum Unternehmen mit uns zusammenarbeiten",
+      "subtitle": "Ein modernes Werkzeug, um mehr Umsatz zu erzielen – ohne steigende Fixkosten.",
+      "reach_new_customers": {
+        "title": "Neue Kunden gewinnen",
+        "desc": "Erreiche Menschen, die aktiv nach lokalen Angeboten suchen."
+      },
+      "increase_local_visibility": {
+        "title": "Lokale Sichtbarkeit erhöhen",
+        "desc": "Erscheine in Suchen, Kategorien und als Empfehlung in deiner Stadt."
+      },
+      "fill_quiet_periods": {
+        "title": "Ruhige Zeiten optimal nutzen",
+        "desc": "Bewirb deine Angebote in schwächeren Zeiten und fülle Auslastungslücken."
+      },
+      "build_customer_loyalty": {
+        "title": "Kundenbindung stärken",
+        "desc": "Verwandle Erstbesucher in Stammkunden und begeistere mit neuen Erlebnissen."
+      },
+      "easy_deal_management": {
+        "title": "Einfache Deal-Verwaltung",
+        "desc": "Erstelle und verwalte deine Angebote komfortabel im Dashboard."
+      },
+      "performance_based_growth": {
+        "title": "Erfolgsbasiertes Wachstum",
+        "desc": "Gezielte Aktionen, die nachweislich mehr Umsatz bringen."
+      }
+    },
+    "create_deals": {
+      "title_1": "Erstelle Angebote, ",
+      "title_2": "die zu deinem Business passen.",
+      "subtitle": "Du bestimmst, wann, wo und wie deine Angebote verfügbar sind.",
+      "deal_types": {
+        "limited_quantity_offers": "Limitierte Angebote",
+        "last_minute_promotions": "Last-Minute Aktionen",
+        "seasonal_campaigns": "Saisonale Kampagnen",
+        "weekday_specials": "Wochentags-Specials",
+        "time_based_deals": "Zeitbasierte Deals",
+        "family_and_kids_offers": "Familien & Kinder Angebote",
+        "event_based_promotions": "Event-Promotions",
+        "universal_business_vouchers": "Universelle Gutscheine",
+        "opening_specials": "Eröffnungsangebote"
+      }
+    },
+    "features": {
+      "secure_payments": {
+        "title": "Sichere Zahlungen",
+        "desc": "Bankverschlüsselt und sicher bei jeder Transaktion."
+      },
+      "qr_protected_redemption": {
+        "title": "QR-geschützte Einlösung",
+        "desc": "Jeder Gutschein wird sicher geprüft."
+      },
+      "verified_customers": {
+        "title": "Verifizierte Kunden",
+        "desc": "Echte, nachvollziehbare Besucher in deinem Betrieb."
+      },
+      "fraud_prevention": {
+        "title": "Betrugsschutz",
+        "desc": "Aktive Überwachung schützt deinen Umsatz."
+      },
+      "safe_transactions": {
+        "title": "Transparente Abwicklung",
+        "desc": "Faire & transparente Auszahlung."
+      }
+    },
+    "promotional_banner": {
+      "title_1": "Bereit, dein Business auf das ",
+      "title_2": "nächste Level",
+      "title_3": "zu bringen?",
+      "desc_1": "Werde jetzt Partner auf Vouchado, gewinne",
+      "desc_highlight_1": "neue Kunden,",
+      "desc_2": "fülle",
+      "desc_highlight_2": "freie Kapazitäten",
+      "desc_3": "und",
+      "desc_highlight_3": "steigere deinen Umsatz",
+      "desc_4": "– ganz einfach.",
+      "cta_primary": "Jetzt Partner werden",
+      "cta_secondary": "Mit unserem Team sprechen"
+    }
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "your_items": "Ihre Artikel",
+    "select_all_items": "Alle Artikel auswählen",
+    "select_all": "Alle auswählen",
+    "continue_shopping": "Weiter einkaufen",
+    "clear_cart": "Warenkorb leeren",
+    "empty_title": "Ihr Warenkorb ist leer",
+    "empty_desc": "Sie haben noch keine Artikel in Ihren Warenkorb gelegt.",
+    "order_summary": "Bestellübersicht",
+    "selected_items": "Ausgewählte Artikel",
+    "item": "Artikel",
+    "items": "Artikel",
+    "unit": "Stück",
+    "units": "Stück",
+    "no_items_selected": "Keine Artikel ausgewählt.",
+    "no_items_selected_desc": "Bitte wählen Sie Artikel aus Ihrem Warenkorb aus.",
+    "subtotal": "Zwischensumme",
+    "vat": "Mehrwertsteuer",
+    "coupon_discount": "Gutschein-Rabatt",
+    "points_discount": "Punkte-Rabatt",
+    "total": "Gesamtsumme",
+    "use_points": "Nutzen Sie Ihre Punkte für noch mehr Rabatt",
+    "points_available": "Punkte verfügbar.",
+    "redeem_points": "Punkte einlösen",
+    "coupon_placeholder": "Gutscheincode eingeben",
+    "apply_coupon": "Anwenden",
+
+    "loss_of_the_right_of_withdrawal": "Verlust des Widerrufsrechts",
+    "loss_of_the_right_of_withdrawal_desc": "Ich bestätige, dass ich zur Kenntnis genommen habe, dass mein Widerrufsrecht bei vollständiger Erbringung der Dienstleistung erlischt.",
+
+    "early_redemption": "Vorzeitige Einlösung",
+    "early_redemption_desc": "Ich verlange ausdrücklich, dass die Dienstleistung auf meinen Wunsch bereits vor Ablauf der 14-tägigen Widerrufsfrist erbracht werden kann.",
+
+    "agree_with": "Ich stimme den",
+    "terms_and_conditions": "Nutzungsbedingungen",
+    "and": "und der",
+    "privacy_policy": "Datenschutzrichtlinie zu.",
+
+    "agree_cancelation": "Stornierungsrichtlinie zu.",
+    "cancelation_policy": "Stornierungsrichtlinie zu.",
+
+    "proceed_checkout": "Zur Kasse gehen",
+    "trusted": {
+      "sec1": {
+        "title": "VOUCHADO-GARANTIE",
+        "desc": "Angebote immer 20 % günstiger oder MEHR!"
+      },
+      "sec2": {
+        "title": "Kostenlose Stornierung",
+        "desc": "innerhalb von 14 Tagen nach dem Kauf - ausgenommen Last-Minute-Buchungen oder feste Termine"
+      },
+      "sec3": {
+        "title": "Sichere Zahlung",
+        "desc": "Ihre Zahlungsinformationen sind zu 100 % sicher."
+      }
+    },
+    "bottom": {
+      "title_1": "Sie erhalten",
+      "title_2": "Punkte",
+      "title_3": "mit diesem Kauf."
+    }
+  },
+  "wishlist": {
+    "title": "Wunschliste",
+    "empty_title": "Ihre Wunschliste ist leer",
+    "empty_desc": "Speichern Sie Ihre Lieblingsartikel, um sie später hier zu sehen."
+  },
+  "vouchers": {
+    "title": " Deine uneingelösten Gutscheine",
+    "unredeemed_vouchers": "Nicht eingelöste Gutscheine",
+    "voucher_id": "Gutschein-ID",
+    "qty": "Anz.",
+    "deal_name": "Angebot",
+    "payment": "Zahlung",
+    "expire_date": "Ablaufdatum",
+    "no_unused_voucher": "Keine unbenutzten Gutscheine",
+    "bottom": {
+      "title": "Gutschein nicht gefunden?",
+      "description": "Es kann bis zu 5 Minuten dauern, bis Gutscheine angezeigt werden.",
+      "cta": "Aktualisieren"
+    }
+  },
+  "contact": {
+    "title": "Kontakt",
+    "badge": "WIR SIND FÜR DICH DA",
+    "heading_1": "Hast du eine Frage oder brauchst du",
+    "heading_highlight": "Unterstützung?",
+    "subheading_1": "Schreib uns einfach eine Nachricht.",
+    "subheading_2": "Unser Team",
+    "subheading_highlight": "meldet sich so schnell wie möglich",
+    "subheading_3": "bei dir.",
+    "quick_response": "Schnelle Antwort",
+    "quick_response_sub": "Wir antworten dir in der Regel innerhalb von 24 Stunden.",
+    "real_people": "Echte Menschen",
+    "real_people_sub": "Bei uns sprichst du mit echten Menschen, die dir weiterhelfen.",
+    "secure_100": "100 % Sicher",
+    "secure_100_sub": "Deine Daten sind bei uns geschützt und werden vertraulich behandelt.",
+
+    "form": {
+      "name": "Dein Name",
+      "email": "Deine E-Mail",
+      "topic": "Betreff",
+      "message": "Deine Nachricht",
+      "message_required": "*",
+      "name_placeholder": "Dein Name",
+      "email_placeholder": "Deine E-Mail-Adresse",
+      "topic_placeholder": "Worum geht es?",
+      "message_placeholder": "Beschreibe uns dein Anliegen hier ...",
+      "cta": "Nachricht senden"
+    },
+    "contact_info": {
+      "email": {
+        "title": "E-Mail",
+        "value": "info@gmail.com"
+      },
+      "phone": {
+        "title": "Telefon",
+        "value": "+12120000000",
+        "time": "Mo – Fr: 8:00 – 18:00 Uhr"
+      },
+      "address": {
+        "title": "Adresse",
+        "value": "123 Main St, Anytown, USA"
+      }
+    },
+    "promotional_banner": {
+      "title_1": "Lass dein Business mit",
+      "title_highlight": "VOUCHADO",
+      "title_2": "wachsen",
+      "desc_1": "Bereits",
+      "desc_highlight": "über 300 Unternehmen",
+      "desc_2": "nutzen unsere Plattform, um neue Kunden zu gewinnen, freie Kapazitäten zu füllen und ihren Umsatz zu steigern – ganz ohne Vorabkosten.",
+      "partner_trust": "300+ Partner vertrauen uns",
+      "cta_primary": "Jetzt Partner werden"
+    }
+  },
+  "chat": {
+    "search_by_name_placeholder": "Nach Namen suchen",
+    "write_message_placeholder": "Verfasse hier deine Nachricht...",
+    "no_messages": "Keine Nachrichten"
+  },
+  "shared": {
+    "utility": {
+      "no_data": "Keine Daten verfügbar",
+      "no_data_desc": "Wir konnten keine Daten finden, die Ihrer Suche entsprechen.",
+      "no_data_try_again": "Versuchen Sie es später erneut.",
+      "file_upload": {
+        "browse_file": "Datei durchsuchen",
+        "adjust_image": "Bild anpassen",
+        "cancel": "Abbrechen",
+        "save_crop": "Speichern & Zuschneiden"
+      }
+    },
+    "search": {
+      "search_location": "Suchort eingeben",
+      "search_category": "Kategorie oder Dienstleistung suchen",
+      "search_button": "Suche"
+    },
+    "filters": {
+      "title": "Filter",
+      "price_range": "Preisspanne",
+      "min_price": "Mindestpreis",
+      "max_price": "Höchstpreis",
+      "rating": "Bewertung",
+      "clear_all": "Filter löschen",
+
+      "availability": {
+        "title": "Verfügbarkeit",
+        "last_day": "Endet heute",
+        "only_one_week": "Nur noch diese Woche",
+        "discount": "50 % Rabatt oder mehr"
+      }
+    },
+    "sort": {
+      "title": "Sortieren nach",
+      "options": {
+        "popular": "Beliebtheit",
+        "low_to_high": "Preis: Aufsteigend",
+        "high_to_low": "Preis: Absteigend"
+      }
+    },
+    "policy_steps": {
+      "step_1": {
+        "title": "Vouchado-Garantie",
+        "description": "Sparen Sie immer 20 % und MEHR!"
+      },
+      "step_2": {
+        "title": "Sofortige Bestätigung",
+        "description": "Buchen Sie und erhalten Sie sofort eine Bestätigung."
+      },
+      "step_3": {
+        "title": "Sichere Zahlungen",
+        "description": "100 % sicher und geschützt."
+      },
+      "step_4": {
+        "title": "24/7-Support",
+        "description": "Persönlicher Support – kein Chatbot"
+      }
+    }
+  },
+  "user_profile": {
+    "personal_info": {
+      "title": "Persönliche Informationen",
+      "edit_button": "Bearbeiten",
+      "form": {
+        "name": "Vollständiger Name",
+        "name_placeholder": "John Carter",
+        "email": "E-Mail-Adresse",
+        "email_placeholder": "johncarter@brix.com",
+        "phone": "Telefonnummer",
+        "phone_placeholder": "+1234567890",
+        "address": "Adresse",
+        "address_placeholder": "123 Main St, Anytown, USA",
+        "country": "Land",
+        "country_placeholder": "America",
+        "city": "Stadt",
+        "city_placeholder": "Austin",
+        "update": "Aktualisieren",
+        "cancel": "Abbrechen"
+      }
+    },
+    "my_purchases": {
+      "title": "Meine Einkäufe",
+      "order_id": "Bestell-ID",
+      "view_details": "Details anzeigen",
+      "no_purchases": "Keine Einkäufe",
+      "leave_review": "Bewertung abgeben",
+      "point": "2 Punkte für jede Bewertung",
+      "order_details": {
+        "title": "Bestelldetails",
+        "title_subtitle": "Dienstleistungen",
+        "cta": {
+          "view_coupon": "Gutschein anzeigen",
+          "view_details": "Details anzeigen",
+          "chat": "Mit Verkäufer chatten"
+        },
+        "pricing_summary": {
+          "item": "Artikel",
+          "items": "Artikel",
+          "subtotal": "Zwischensumme",
+          "vat": "MwSt.",
+          "coupon_discount": "Gutscheinrabatt",
+          "voucher_discount": "Voucherrabatt",
+          "total": "Gesamtsumme",
+          "purchase_again": "Erneut kaufen",
+          "cancel_order": "Bestellung stornieren"
+        }
+      }
+    },
+    "aside": {
+      "loyal_points": {
+        "title": "Punkte gesammelt",
+        "desc_1": "Du hast bereits",
+        "desc_2": "Punkte gesammelt",
+        "desc_3": "Sammle nur noch",
+        "desc_4": "Punkte und sichere dir deinen",
+        "desc_5": "So nutzen Sie Punkte:",
+        "desc_6": "Lösen Sie Ihre Punkte an der Kasse ein, um exklusive Rabatte auf Ihren nächsten Einkauf freizuschalten.",
+        "voucher": "Vouchado Gutschein",
+        "note": {
+          "title": "Hinweis:",
+          "desc_1": "Für je 1.000 eingelöste Punkte erhalten Sie einen Rabatt von €",
+          "desc_2": "."
+        }
+      },
+
+      "activity": {
+        "title": "Letzte Aktivitäten"
+      },
+
+      "action": {
+        "title": "Aktionen",
+        "change_pass": "Passwort ändern",
+        "log_out": "Abmelden",
+        "delete_account": "Konto löschen"
+      },
+
+      "form": {
+        "title": "Passwort ändern",
+        "current_pass": "Aktuelles Passwort",
+        "current_pass_placeholder": "Geben Sie Ihr aktuelles Passwort ein",
+        "new_pass": "Neues Passwort",
+        "new_pass_placeholder": "Geben Sie Ihr neues Passwort ein",
+        "confirm_pass": "Passwort bestätigen",
+        "confirm_pass_placeholder": "Bestätigen Sie Ihr neues Passwort",
+        "update": "Aktualisieren"
+      },
+
+      "delete_account_dialog": {
+        "title": "Konto löschen",
+        "description": "Aktion ist absolut unwiderruflich. Ihre aktiven Pakete, Statistikprofil und Datenlisten werden umgehend gelöscht."
+      },
+      "logout_dialog": {
+        "title": "Abmelden",
+        "description": "Sind Sie sicher, dass Sie sich aus Ihrer Sitzung im Anbieter-Dashboard abmelden möchten?"
+      }
+    }
+  },
+  "provider_profile": {
+    "notifications_page": {
+      "title": "Benachrichtigungen",
+      "subtitle": "Bleiben Sie auf dem Laufenden über Ihre neuesten Bestellungen, Zahlungen und System-Updates",
+      "unread_badge": "ungelesen",
+      "new_badge": "neu",
+      "all": "Alle",
+      "unread": "Ungelesen",
+      "mark_all_read": "Alle als gelesen markieren",
+      "no_notifications_title": "Keine Benachrichtigungen gefunden",
+      "no_notifications_empty": "Derzeit gibt es keine Benachrichtigungen zum Anzeigen.",
+      "no_notifications_unread": "Sie haben alle Ihre Benachrichtigungen gelesen!",
+      "no_notifications_bell_title": "Noch keine Benachrichtigungen",
+      "no_notifications_bell_desc": "Wir benachrichtigen Sie, sobald Updates eintreffen",
+      "view_all": "Alle Benachrichtigungen anzeigen",
+      "view_details": "Details anzeigen",
+      "modal_title": "Benachrichtigungsdetails",
+      "id_label": "Benachrichtigungs-ID",
+      "received_label": "Empfangen"
+    },
+    "dashboard": {
+      "nav": {
+        "dashboard": "Dashboard",
+        "deals": "Deals",
+        "messages": "Nachrichten",
+        "settings": "Einstellungen"
+      },
+
+      "stats_1": {
+        "deals_sold_total": "Verkaufte Deals (Insgesamt)",
+        "all_time": "Gesamtzeitraum",
+        "deals_sold_this_month": "Verkaufte Deals diesen Monat",
+        "this_month": "Diesen Monat",
+        "deals_redeemed": "Eingelöste Deals",
+        "of_sold": "von den verkauften Deals",
+        "deals_unredeemed": "Noch nicht eingelöste Deals",
+        "percentage": "Prozentsatz"
+      },
+
+      "stats_2": {
+        "title": "Deals",
+        "total_revenue": "Gesamtumsatz",
+        "all_time": "Gesamtzeitraum",
+        "active_vouchers": "Aktive Deals insgesamt",
+        "this_month": "Diesen Monat",
+        "expired_vouchers": "Abgelaufene Deals insgesamt",
+        "of_sold": "Von verkauften",
+        "redeemed_vouchers": "Bereits eingelöste Deals"
+      },
+
+      "create_gift_voucher": {
+        "greeting": "Hallo",
+        "subtitle": "Lass dein Business heute wachsen",
+        "button": "Geschenkgutschein erstellen"
+      },
+
+      "voucher_form": {
+        "email": "E-Mail-Adresse",
+        "email_placeholder": "Geben Sie Ihre E-Mail-Adresse ein",
+        "amount": "Betrag",
+        "amount_placeholder": "Geben Sie den Betrag Ihres Gutscheins ein",
+        "continue": "Weiter"
+      },
+      "promo_create_deals": {
+        "scan": {
+          "title": "Gutschein scannen",
+          "description": "Scanne den QR-Code, um den Gutschein einzulösen und die Gültigkeit sofort zu überprüfen.",
+          "note": "Eigene Notiz hinzufügen (optional):",
+          "input_placeholder": "Notizen vor dem Scannen eingeben...",
+          "qr_title": "Warte auf Barcode-Scanner...",
+          "qr_desc_1": "Betätige den Auslöser deines USB-Hardware-Scanners. Die Webcam öffnet sich automatisch in",
+          "qr_desc_2": "oder bei Nichtbenutzung.",
+          "btn": "Webcam jetzt öffnen"
+        },
+        "create_deal": {
+          "title": "Neuen Deal erstellen",
+          "description": "Erstelle in wenigen Minuten einen neuen Deal und gewinne mehr Kunden.",
+          "scan_now": "Jetzt scannen",
+          "create_new_deal": "Neuen Deal erstellen"
+        }
+      },
+
+      "deals_purchased": {
+        "title": "Meine verkauften Deals",
+        "view_all": "Alle anzeigen",
+        "purchase_deals": {
+          "title": "Angebote"
+        },
+        "table": {
+          "service": "Dienstleistung",
+          "category": "Kategorie",
+          "customer": "Kunde",
+          "voucher_id": "Gutschein-ID",
+          "expire_date": "Ablaufdatum",
+          "rating": "Bewertung",
+          "purchase": "Kauf",
+          "revenue": "Umsatz",
+          "status": "Status",
+          "filter_by": {
+            "title": "Filter",
+            "desc": "Deals filtern",
+            "this_month": "Diesen Monat",
+            "previous_month": "Letzten Monat",
+            "redeemed": "Eingelöst",
+            "not_redeemed": "Nicht eingelöst"
+          }
+        }
+      },
+
+      "active_deals": {
+        "title": "Aktive Deals",
+        "description": "Derzeit laufend",
+        "create_deal": {
+          "title": "Dienstleistungen"
+        },
+
+        "table": {
+          "deals": "Deals Name",
+          "category": "Kategorie",
+          "discount": "Rabatt",
+          "revenue": "Umsatz",
+          "sold": "Verkauft",
+          "remaining": "Verbleibend",
+          "redemption": "Einlösung",
+          "action": "Aktionen"
+        },
+        "filter_by": {
+          "all": "Alle",
+          "active": "Aktiv",
+          "inactive": "Inaktiv"
+        },
+        "search": {
+          "placeholder": "Hier suchen..."
+        },
+        "status": {
+          "title": "Status ändern",
+          "active": "Aktiv",
+          "inactive": "Inaktiv",
+          "update": "Aktualisieren"
+        }
+      },
+      "utilities": {
+        "scan_voucher": "Gutschein scannen",
+        "create_new_deal": "Neues Angebot erstellen"
+      }
+    },
+    "provider": {
+      "title": "Dein Unternehmensprofil",
+      "subtitle": "Verwalte deine Unternehmensinformationen und dein öffentliches Profil",
+      "edit": "Bearbeiten",
+      "edit_modal_title": "Unternehmensprofil bearbeiten",
+      "profile_banner": "Profil Banner",
+      "business_logo_alt": "Unternehmenslogo",
+      "not_specified": "Nicht angegeben",
+      "withdrawal": {
+        "available_balance": "Verfügbares Guthaben",
+        "bg_alt": "Guthaben Hintergrund",
+        "withdraw_button": "Auszahlen"
+      },
+      "opening_hours": {
+        "title": "Öffnungszeiten",
+        "open": "Offen",
+        "closed": "Geschlossen",
+        "days": {
+          "monday": "Montag",
+          "tuesday": "Dienstag",
+          "wednesday": "Mittwoch",
+          "thursday": "Donnerstag",
+          "friday": "Freitag",
+          "saturday": "Samstag",
+          "sunday": "Sonntag"
+        }
+      },
+      "description": {
+        "title": "Beschreibung",
+        "no_description": "Keine Beschreibung verfügbar."
+      },
+      "address": {
+        "title": "Adresse",
+        "location_not_available": "Standort nicht verfügbar",
+        "map_title": "Unternehmensstandort"
+      },
+      "payment_history": {
+        "title": "Zahlungsverlauf",
+        "columns": {
+          "date": "DATUM",
+          "transaction_id": "TRANSAKTIONS-ID",
+          "amount": "BETRAG",
+          "status": "STATUS"
+        },
+        "status": {
+          "pending": "Ausstehend",
+          "complete": "Abgeschlossen",
+          "declined": "Abgelehnt"
+        }
+      },
+      "form": {
+        "business_logo": "Unternehmenslogo",
+        "cover_image": "Titelbild",
+        "business_name": "Unternehmensname",
+        "business_name_placeholder": "Akij Group",
+        "full_name": "Vollständiger Name",
+        "full_name_placeholder": "Johnathan Smith",
+        "email": "E-Mail-Adresse",
+        "email_placeholder": "johncarter@brix.com",
+        "phone": "Telefonnummer",
+        "phone_placeholder": "12134564598",
+        "website": "Webseite (optional)",
+        "website_placeholder": "beispiel.de",
+        "business_category": "Unternehmenskategorie",
+        "categories": {
+          "cloth": "Kleidung",
+          "beauty_wellness": "Beauty & Wellness",
+          "grocery": "Lebensmittel",
+          "pet": "Haustiere"
+        },
+        "business_description": "Unternehmensbeschreibung",
+        "business_description_placeholder": "Bitte beschreiben Sie...",
+        "address_placeholder": "Vollständige Adresse eingeben",
+        "cancel": "Abbrechen",
+        "update": "Aktualisieren"
+      }
+    },
+    "settings": {
+      "sidebar": {
+        "analytics": "Performance",
+        "payment_info": "Zahlungsinformationen",
+        "notifications": "Benachrichtigungen",
+        "change_password": "Passwort ändern",
+        "activate_account": "Konto aktivieren",
+        "terms_and_policies": "AGB & Richtlinien"
+      },
+      "analytics": {
+        "title": "Unternehmensauswertungen",
+        "total_revenue": "Gesamtumsatz",
+        "filter": {
+          "select_filter": "Filter auswählen",
+          "this_week": "Diese Woche",
+          "this_month": "Diesen Monat",
+          "last_3_months": "Letzte 3 Monate"
+        },
+        "legend": {
+          "revenue": "Umsatz",
+          "purchases": "Käufe"
+        }
+      },
+      "payment_information": {
+        "title": "Zahlungsinformationen",
+        "payment_method": {
+          "title": "Zahlungsmethode",
+          "edit": "Bearbeiten",
+          "auto_connection": "Automatische Verbindung",
+          "view_account": "Konto anzeigen"
+        },
+        "dialog": {
+          "account_number": "Kontonummer",
+          "pleace_holder": "Gib deine Stripe-Konto-ID ein",
+          "save": "Speichern"
+        }
+      },
+      "notifications": {
+        "title": "Benachrichtigungen",
+        "stock_warning": {
+          "title": "Bestandswarnung",
+          "description": "Erhalte eine Benachrichtigung, wenn der Bestand niedrig und beliebt ist."
+        },
+        "voucher_redemption": {
+          "title": "Gutscheineinlösung",
+          "description": "Erhalte eine Benachrichtigung, wenn ein Gutschein eingelöst wird."
+        },
+        "new_voucher_purchase": {
+          "title": "Neuer Gutscheinkauf",
+          "description": "Erhalte eine Benachrichtigung, wenn Kunden einen Gutschein kaufen."
+        },
+        "service_notifications": {
+          "title": "Service-Benachrichtigungen",
+          "description": "Erhalte Benachrichtigungen bei Erstellung, Aktualisierung oder Löschung von Services."
+        }
+      },
+      "change_password": {
+        "title": "Passwort ändern",
+        "current_password": {
+          "label": "Aktuelles Passwort",
+          "placeholder": "Aktuelles Passwort eingeben"
+        },
+        "new_password": {
+          "label": "Neues Passwort",
+          "placeholder": "Neues Passwort eingeben"
+        },
+        "confirm_password": {
+          "label": "Neues Passwort bestätigen",
+          "placeholder": "Neues Passwort bestätigen"
+        },
+        "update_button": "Aktualisieren"
+      },
+      "account_activation": {
+        "title": "Kontoaktivierung",
+        "processing": "Wird verarbeitet...",
+        "deleting": "Wird gelöscht...",
+        "activate": {
+          "title": "Konto aktivieren",
+          "description": "Sichtbarkeit deines Unternehmensprofils wieder aktivieren",
+          "button": "Konto aktivieren"
+        },
+        "deactivate": {
+          "title": "Konto deaktivieren",
+          "description": "Deaktiviere dein Unternehmensprofil vorübergehend",
+          "button": "Konto deaktivieren"
+        },
+        "delete": {
+          "title": "Konto löschen",
+          "description": "Dein Konto und alle Daten dauerhaft löschen",
+          "button": "Konto löschen"
+        },
+        "email": {
+          "title": "E-Mail-Adresse bestätigen",
+          "description": "Bestätige deine E-Mail-Adresse, um alle Funktionen nutzen zu können.",
+          "resend_button": "E-Mail erneut senden"
+        },
+        "phone": {
+          "title": "Telefonnummer bestätigen",
+          "description": "Bestätige deine Telefonnummer, um alle Funktionen nutzen zu können.",
+          "resend_button": "SMS erneut senden"
+        },
+        "dialog": {
+          "activate_title": "Konto aktivieren?",
+          "deactivate_title": "Konto deaktivieren?",
+          "delete_title": "Konto löschen?",
+          "activate_desc": "Bist du sicher, dass du dein Unternehmenskonto reaktivieren möchtest? Dadurch wird dein Profil wieder öffentlich sichtbar.",
+          "deactivate_desc": "Bist du sicher, dass du dein Unternehmenskonto vorübergehend deaktivieren möchtest? Du kannst dich jederzeit wieder anmelden, um es zu reaktivieren.",
+          "delete_desc": "Diese Aktion kann nicht rückgängig gemacht werden. Deine aktiven Pakete, Statistiken und Daten werden sofort unwiderruflich gelöscht.",
+          "confirm_activate": "Aktivieren",
+          "confirm_deactivate": "Deaktivieren",
+          "confirm_delete": "Löschen bestätigen"
+        },
+        "errors": {
+          "something_went_wrong": "Etwas ist schiefgelaufen"
+        }
+      },
+      "terms_and_policies": {
+        "title": "AGB & Richtlinien",
+        "description": "Hier findest du alle unsere rechtlichen Dokumente."
+      }
+    }
+  },
+  "user_dropdown": {
+    "my_profile": "Mein Profil",
+    "dashboard": "Dashboard",
+    "logout": "Abmelden",
+    "logout_success": "Erfolgreich abgemeldet"
+  },
+  "checkout": {
+    "success": {
+      "title": "Zahlung erfolgreich",
+      "description": "Ihre Bestellung wurde bestätigt und Ihr Einlösegutschein ist einsatzbereit."
+    },
+    "message": {
+      "order_details": "Bestelldetails",
+      "item": "Artikel",
+      "items": "Artikel",
+      "sub_total": "Zwischensumme",
+      "vat": "MwSt. (20%)",
+      "coupon_discount": "Gutscheinrabatt",
+      "vouchado_voucher": "Vouchado-Gutschein",
+      "total": "Gesamtbetrag",
+      "earned_prefix": "Sie haben",
+      "earned_suffix": "Vouchado-Punkte mit diesen Angeboten gesammelt.",
+      "voucher_id": "Gutschein-ID",
+      "qty": "Menge",
+      "code_name": "Code / Name",
+      "payment": "Zahlung",
+      "expire_date": "Ablaufdatum",
+      "view_coupons": "Gutscheine anzeigen",
+      "explore_deals": "Angebote entdecken",
+      "download_all": "Alle herunterladen"
+    }
+  },
+  "review_form": {
+    "title": "Bewerte dein Erlebnis",
+    "subtitle": "Dein Feedback hilft anderen und unterstützt uns, noch besser zu werden.",
+    "overall_title": "Gesamterlebnis",
+    "overall_subtitle": "Wie zufrieden warst du insgesamt mit deinem Erlebnis?",
+    "friendliness_title": "Freundlichkeit",
+    "friendliness_subtitle": "Wie freundlich war das Team?",
+    "recommendation_title": "Würde ich wieder machen",
+    "recommendation_subtitle": "Würdest du dieses Angebot weiterempfehlen?",
+    "value_title": "Preis-Leistung",
+    "value_subtitle": "Wie zufrieden warst du mit dem Erlebnis für den bezahlten Preis?",
+    "as_described_title": "Wie beschrieben",
+    "as_described_subtitle": "Hat das Erlebnis deinen Erwartungen und der Beschreibung auf Vouchado entsprochen?",
+    "comment_label": "Anmerkungen (optional)",
+    "comment_placeholder": "Schreibe etwas zu deiner Erfahrung...",
+    "submit_button": "Bewertung absenden"
+  },
+  "cookies_modal": {
+    "brand": "vouchado",
+    "title": "Wir verwenden Cookies 🍪",
+    "description_1": "Wir verwenden notwendige Technologien, damit Vouchado funktioniert.",
+    "description_2": "Mit deiner Zustimmung verwenden wir außerdem Technologien für Analyse, Marketing und personalisierte Inhalte. Du kannst deine Auswahl jederzeit ändern.",
+    "accept_all": "Alle akzeptieren",
+    "necessary_only": "Nur notwendige",
+    "settings": "Einstellungen",
+    "imprint": "Impressum",
+    "privacy_policy": "Datenschutz",
+    "cookie_policy": "Cookie-Richtlinie",
+    "save": "Speichern",
+    "categories": {
+      "necessary": {
+        "title": "Notwendig",
+        "description": "Diese Cookies und Technologien sind erforderlich, damit die Website einwandfrei funktioniert."
+      },
+      "functional": {
+        "title": "Funktional",
+        "description": "Diese Technologien ermöglichen zusätzliche Funktionen und eine personalisierte Nutzung."
+      },
+      "analytics": {
+        "title": "Statistik",
+        "description": "Diese Technologien helfen uns zu verstehen, wie Besucher unsere Website nutzen."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "description": "Diese Technologien werden verwendet, um dir passende Werbung anzuzeigen und den Erfolg zu messen."
+      }
+    },
+    "accordion_details": "Zusätzliche Informationen zu den hier genutzten Cookies und Anbietern."
+  }
+}
