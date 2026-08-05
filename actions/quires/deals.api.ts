@@ -1,0 +1,31 @@
+import { api } from "../TApi";
+
+export const getDeals = (query?: string) =>
+  api.get<any>(`/deals?${query}`, {
+    tags: ["deals"],
+    revalidate: 0,
+  });
+
+export const getDealDetails = (slug: string) =>
+  api.get<any>(`/deals/${slug}`, {
+    tags: [`deals-${slug}`],
+    revalidate: 0,
+  });
+
+export const getDealTrending = () =>
+  api.get<any>(`/deals/trending`, {
+    tags: ["deals"],
+    revalidate: 0,
+  });
+
+export const getActiveDeals = (query?: string) =>
+  api.get<any>(`/provider/active-deals?${query}`, {
+    tags: ["provider-active-deals"],
+    revalidate: 0,
+  });
+
+export const getPurchasedDeals = (query?: string) =>
+  api.get<any>(`/provider/purchased-deals?${query}`, {
+    tags: ["provider-purchases"],
+    revalidate: 0,
+  });
